@@ -1,0 +1,179 @@
+{
+  "public_slug": "concierge-group-xtxg58x",
+  "default_language": "es",
+  "brand_style": "black-gold",
+  "business_type": "general",
+  "business_name": "Concierge Group Vallarta & Riviera Nayarit",
+  "logo_url": "https://www.hmulink.com/links/concierge-group-xtxg58x/assets/logo.jpg",
+  "primary_image_url": "https://www.hmulink.com/links/concierge-group-xtxg58x/assets/sunset.jpg",
+  "gallery_images": [
+    {
+      "url": "https://www.hmulink.com/links/concierge-group-xtxg58x/assets/sunset.jpg"
+    }
+  ],
+  "gallery_aspect": "3/4",
+  "whatsapp": "+523223209060",
+  "phone": "+523223209060",
+  "public_email": "conciergegrouppv@gmail.com",
+  "instagram": "https://www.instagram.com/conciergegroup.pv.rn/",
+  "facebook": "https://www.facebook.com/ConciergeGroupPV",
+  "tiktok": null,
+  "website": null,
+  "booking_url": null,
+  "primary_cta": "whatsapp",
+  "google_maps_url": null,
+  "google_reviews_url": null,
+  "other_public_link": null,
+  "delivery_pickup_links": [],
+  "portfolio_link": null,
+  "content": {
+    "es": {
+      "short_description": "La comunidad de concierges y promotores turísticos de Puerto Vallarta y Riviera Nayarit. Conectamos a quienes atienden al visitante con los mejores servicios del destino.",
+      "address": "",
+      "opening_hours_text": "Las fechas de nuestros eventos se anuncian en nuestro Facebook.",
+      "service_area_text": "Puerto Vallarta y Riviera Nayarit.",
+      "client_care_text": "Para concierges, recepcionistas, RP, agentes de viajes, wedding planners, transportistas y creadores de contenido. Formes o no parte de la asociación, eres bienvenido.",
+      "reservations_text": "Registro gratuito a nuestros eventos por WhatsApp.",
+      "service_categories": [
+        "Para concierges y promotores",
+        "Para proveedores turísticos",
+        "Eventos"
+      ],
+      "services": [
+        {
+          "category": "Para concierges y promotores",
+          "name": "Networking con proveedores",
+          "description": "Conoce servicios turísticos para recomendar a tus huéspedes: cortesías, descuentos, flyers y contacto directo"
+        },
+        {
+          "category": "Para concierges y promotores",
+          "name": "Ingresos por recomendación",
+          "description": "Esquemas de comisión de los proveedores participantes"
+        },
+        {
+          "category": "Para concierges y promotores",
+          "name": "Capacitación y actualización",
+          "description": "Talleres y conferencias para quienes atienden al visitante"
+        },
+        {
+          "category": "Para proveedores turísticos",
+          "name": "Stand en nuestros eventos",
+          "description": "Presenta tus productos, servicios y comisiones a concierges de toda la bahía"
+        },
+        {
+          "category": "Para proveedores turísticos",
+          "name": "Promoción conjunta del destino",
+          "description": "Súmate a las marcas aliadas de Concierge Group"
+        },
+        {
+          "category": "Eventos",
+          "name": "Sunset Networking",
+          "description": "Stands, cóctel en la playa y rifa de regalos frente al mar en la Zona Romántica"
+        },
+        {
+          "category": "Eventos",
+          "name": "Convención de Concierges",
+          "description": "Stands, talleres, conferencias y cóctel de clausura"
+        },
+        {
+          "category": "Eventos",
+          "name": "Gala de Concierge Group",
+          "description": "Reconocimientos a los concierges y negocios que impulsan el turismo local"
+        }
+      ],
+      "featured_package": {
+        "name": "Únete a la comunidad",
+        "description": "Eventos gratuitos para concierges y promotores turísticos. Escríbenos por WhatsApp para registrarte al próximo."
+      },
+      "policies": [],
+      "faq": [
+        {
+          "question": "¿Quién puede asistir a los eventos?",
+          "answer": "Concierges, recepcionistas, RP, agentes de viajes, wedding planners, transportistas, creadores de contenido y otros promotores del sector turístico, formen o no parte de la asociación."
+        },
+        {
+          "question": "¿Cuánto cuesta asistir?",
+          "answer": "El registro a nuestros eventos para concierges y promotores es gratuito."
+        },
+        {
+          "question": "¿Soy proveedor turístico, cómo participo?",
+          "answer": "Escríbenos por WhatsApp o correo para conocer cómo tener un stand en nuestros eventos."
+        }
+      ]
+    },
+    "en": {
+      "short_description": "The community of concierges and tourism promoters in Puerto Vallarta and Riviera Nayarit. We connect the people who care for visitors with the best services in the destination.",
+      "address": "",
+      "opening_hours_text": "Our event dates are announced on our Facebook page.",
+      "service_area_text": "Puerto Vallarta and Riviera Nayarit.",
+      "client_care_text": "For concierges, front desk staff, PRs, travel agents, wedding planners, transportation providers and content creators. Members and non-members are welcome.",
+      "reservations_text": "Free registration for our events on WhatsApp.",
+      "service_categories": [
+        "For concierges and promoters",
+        "For tourism providers",
+        "Events"
+      ],
+      "services": [
+        {
+          "category": "For concierges and promoters",
+          "name": "Networking with providers",
+          "description": "Discover tourism services to recommend to your guests: comps, discounts, flyers and direct contact"
+        },
+        {
+          "category": "For concierges and promoters",
+          "name": "Referral income",
+          "description": "Commission programs from participating providers"
+        },
+        {
+          "category": "For concierges and promoters",
+          "name": "Training and updates",
+          "description": "Workshops and talks for the people who care for visitors"
+        },
+        {
+          "category": "For tourism providers",
+          "name": "A booth at our events",
+          "description": "Present your products, services and commissions to concierges from all around the bay"
+        },
+        {
+          "category": "For tourism providers",
+          "name": "Joint destination promotion",
+          "description": "Join Concierge Group's partner brands"
+        },
+        {
+          "category": "Events",
+          "name": "Sunset Networking",
+          "description": "Booths, a cocktail on the beach and a gift raffle by the sea in the Zona Romántica"
+        },
+        {
+          "category": "Events",
+          "name": "Concierge Convention",
+          "description": "Booths, workshops, talks and a closing cocktail"
+        },
+        {
+          "category": "Events",
+          "name": "Concierge Group Gala",
+          "description": "Awards for the concierges and businesses that drive local tourism"
+        }
+      ],
+      "featured_package": {
+        "name": "Join the community",
+        "description": "Free events for concierges and tourism promoters. Message us on WhatsApp to register for the next one."
+      },
+      "policies": [],
+      "faq": [
+        {
+          "question": "Who can attend the events?",
+          "answer": "Concierges, front desk staff, PRs, travel agents, wedding planners, transportation providers, content creators and other tourism promoters, whether or not they are members."
+        },
+        {
+          "question": "How much does it cost to attend?",
+          "answer": "Registration for our events is free for concierges and promoters."
+        },
+        {
+          "question": "I'm a tourism provider. How can I take part?",
+          "answer": "Message us on WhatsApp or email to learn how to get a booth at our events."
+        }
+      ]
+    }
+  }
+}

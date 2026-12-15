@@ -1,0 +1,20 @@
+{
+  "_comment": "Prellenado del formulario de MODIFICACION de esta pagina regalada (claves = tally-field-aliases.json). Lo manda el workflow 'Entregar regalo' (modo entrega). Solo datos ya publicos en la pagina (Facebook ConciergeGroupPV y prensa local).",
+  "default_language": "Español primero",
+  "business_name": "Concierge Group Vallarta & Riviera Nayarit",
+  "business_type": "Otro negocio local de servicios",
+  "short_description": "La comunidad de concierges y promotores turísticos de Puerto Vallarta y Riviera Nayarit. Conectamos a quienes atienden al visitante con los mejores servicios del destino.",
+  "phone": "+523223209060",
+  "whatsapp": "+523223209060",
+  "public_email": "conciergegrouppv@gmail.com",
+  "instagram": "https://www.instagram.com/conciergegroup.pv.rn/",
+  "service_area_text": "Puerto Vallarta y Riviera Nayarit.",
+  "opening_hours_text": "Las fechas de nuestros eventos se anuncian en nuestro Facebook.",
+  "reservations_text": "Sí — por teléfono o WhatsApp",
+  "service_categories_text": "Para concierges y promotores, Para proveedores turísticos, Eventos",
+  "services_text": "Para concierges y promotores:\nNetworking con proveedores — Conoce servicios turísticos para recomendar a tus huéspedes: cortesías, descuentos, flyers y contacto directo\nIngresos por recomendación — Esquemas de comisión de los proveedores participantes\nCapacitación y actualización — Talleres y conferencias para quienes atienden al visitante\nPara proveedores turísticos:\nStand en nuestros eventos — Presenta tus productos, servicios y comisiones a concierges de toda la bahía\nPromoción conjunta del destino — Súmate a las marcas aliadas de Concierge Group\nEventos:\nSunset Networking — Stands, cóctel en la playa y rifa de regalos frente al mar en la Zona Romántica\nConvención de Concierges — Stands, talleres, conferencias y cóctel de clausura\nGala de Concierge Group — Reconocimientos a los concierges y negocios que impulsan el turismo local",
+  "featured_text": "Únete a la comunidad — Eventos gratuitos para concierges y promotores turísticos. Escríbenos por WhatsApp para registrarte al próximo.",
+  "faq_text": "¿Quién puede asistir a los eventos?\nConcierges, recepcionistas, RP, agentes de viajes, wedding planners, transportistas, creadores de contenido y otros promotores del sector turístico, formen o no parte de la asociación.\n\n¿Cuánto cuesta asistir?\nEl registro a nuestros eventos para concierges y promotores es gratuito.\n\n¿Soy proveedor turístico, cómo participo?\nEscríbenos por WhatsApp o correo para conocer cómo tener un stand en nuestros eventos.",
+  "primary_cta": "WhatsApp",
+  "pick_your_style": "Black & Gold — elegante y lujoso"
+}
